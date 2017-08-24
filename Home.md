@@ -6,8 +6,6 @@ The Qlik Sense Governance Collector (**qsgc**) is a web application that collect
 
 ## Getting Started
 
-For detailed instructions, please navigate to the **[wiki](https://github.com/eapowertools/qs-governance-collector/wiki)**.
-
 ### What is the qsgc?
 The qsgc 2 tier application with a web application and an agent.
 * The web application is a simple front end for starting governance collection processes.
