@@ -1,1 +1,2 @@
-Custom Sidebar
+[TOP](/)
+[Installation](/installation)
