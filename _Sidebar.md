@@ -1,2 +1,2 @@
-[TOP](/)    
-* [Installation](/installation)
+[TOP](./)    
+* [Installation](./installation)
