@@ -39,4 +39,4 @@ metadataPath
 |-- qvdOutputPath
 ```
 
-If it is necessary to change the agent configuration to point the metadata path and qvd path to another location, review the **[agent configuration](./npm-install/#configure-the-agent)** section of the wiki.S 
+If it is necessary to change the agent configuration to point the metadata path and qvd path to another location, review the **[agent configuration](./npm-install/#configure-the-agent)** section of the wiki. 
