@@ -16,3 +16,6 @@
   * [single app mode](./single-app-mode)
   * [access control collection for all users](./access-control-all-users)
   * [access control collection for app objects](./appobject-access-control)
+* Limitations and Cautions
+  * [Limitation: Lineage](./limitation-lineage)
+  * [Caution: Metadata collection for all users](./caution-all-users-metadata-collection)
