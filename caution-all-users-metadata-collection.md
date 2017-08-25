@@ -14,4 +14,4 @@ accessControlAllUsers: false,
 
 Save the config.js file and restart the EAPowertools Service Dispatcher to recycle the agent.
 
-The eapowertools team and the contributing developers of this solution do not recommend setting the `accessControlAllUsers` property to true.  Doing so is at your own risk.  If you run into problems, our recommendation is to switch the property back to false and try again. 
+*The eapowertools team and the contributing developers of this solution do not recommend setting the `accessControlAllUsers` property to true.*  ***Doing so is at your own risk.***  *If you run into problems, our recommendation is to switch the property back to false and try again.*
