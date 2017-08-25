@@ -8,6 +8,7 @@
     * [command line](./command-line)
     * [eapowertools service dispatcher](./eapowertools-service-dispatcher)
     * [node](./node)
+  * [output paths](./output-paths)
 * Webapp
   * [configuration](./configuration)
   * [user guide](./user-guide)
