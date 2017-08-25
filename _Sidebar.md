@@ -10,8 +10,8 @@
     * [node](./node)
   * [output paths](./output-paths)
 * Webapp
-  * [configuration](./configuration)
-  * [user guide](./user-guide)
+  * [configuration](./webapp-configuration)
+  * [user guide](./webapp-user-guide)
 * Extras
   * [audit logging](./audit-logging-switch)
   * [single app mode](./single-app-mode)
