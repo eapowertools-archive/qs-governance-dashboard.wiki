@@ -4,7 +4,7 @@ Performing a governance collector processing step through the web application is
 
 Start by selecting the server running an agent to connect to.
 
-Click one of the four buttons described in the [How does it work](#how-does-it-work) section of the document.  Activating a button will change its color to green.
+Click one of the four buttons described in the [How does it work](./home/#how-does-it-work) section of the document.  Activating a button will change its color to green.
 
 When at least one of the buttons is selected, the Governance button on the right will turn green.  Click the Governance button to start the selected processes.
 
