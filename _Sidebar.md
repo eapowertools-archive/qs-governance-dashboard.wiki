@@ -1,14 +1,18 @@
 ## [TOP](./)
 * Installation
-  * [exe-install](./exe-install)
-  * [npm-install](./npm-install)
+  * [exe install](./exe-install)
+  * [npm install](./npm-install)
 * Agent
   * [api](./api)
   * Operation
-    * [command-line](./command-line)
-    * [eapowertools-service-dispatcher](./eapowertools-service-dispatcher)
+    * [command line](./command-line)
+    * [eapowertools service dispatcher](./eapowertools-service-dispatcher)
     * [node](./node)
 * Webapp
   * [configuration](./configuration)
-  * [user-guide](./user-guide)
-  
+  * [user guide](./user-guide)
+* Extras
+  * [audit logging](./audit-logging-switch)
+  * [single app mode](./single-app-mode)
+  * [access control collection for all users](./access-control-all-users)
+  * [access control collection for app objects](./appobject-access-control)
