@@ -46,6 +46,27 @@ Launches governance collection processes based on supplied arguments in body.
 
 ---
 
+## POST /runsavedselection
+
+* Content-Type: "application/json"
+
+### Body
+
+```
+{
+    "name": "saved selection name",
+    "id": "guid of saved selection"
+}
+```
+
+### Response
+
+* Status: 200
+
+`"Governance collection request submitted"`
+
+---
+
 ## GET /getconfig
 
 Returns the agent configuration for the requested server.
