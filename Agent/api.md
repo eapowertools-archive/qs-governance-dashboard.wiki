@@ -27,7 +27,14 @@ Launches governance collection processes based on supplied arguments in body.
     "boolGenMetadata": true,
     "boolParseLoadScripts": true,
     "boolGenQVDs": true,
-    "boolRefreshGovernanceApp": true
+    "boolRefreshGovernanceApp": true,
+    "appMetadata": {
+        "appArray": [{"name":"Executive Dashboard","id": "bbdf91f6-e2ca-42eb-9f8b-3453d64f4fb3"}]
+    },
+    "accessControl": {
+        "resources": ["App","DataConnection"],
+        "appObjects": ["sheets","storys","bookmarks"]
+    }
 }
 ```
 
@@ -159,3 +166,78 @@ Contacts the respository service api and returns a list of applications in the s
     "privileges": null
 },
 ```
+
+---
+
+## GET /applistfull
+
+Contacts the respository service api and returns a list of applications in the system with full information.
+
+### Response
+
+* Status: 200
+
+```
+{
+    "id": "5a94e3e9-157c-4ec2-8e65-f0a427290d14",
+    "name": "Customer Experience [Telco]",
+    "appId": "",
+    "publishTime": "2017-03-16T01:58:18.310Z",
+    "published": true,
+    "stream": {
+        "id": "1eac4900-d033-4e02-90da-6630189e252b",
+        "name": "Marketing",
+        "privileges": null
+    },
+    "savedInProductVersion": "12.2.2",
+    "migrationHash": "82b8362010f6f32f12217392e08c75194db0d4fc",
+    "availabilityStatus": 0,
+    "privileges": null
+},
+{
+    "id": "e031587e-0e3a-4c7f-9f90-080e7a79fe5a",
+    "name": "Travel Expense Management",
+    "appId": "",
+    "publishTime": "2017-03-16T01:59:29.055Z",
+    "published": true,
+    "stream": {
+        "id": "85497332-5d27-42f8-b8fb-0384e12cce89",
+        "name": "Finance",
+        "privileges": null
+    },
+    "savedInProductVersion": "12.2.2",
+    "migrationHash": "82b8362010f6f32f12217392e08c75194db0d4fc",
+    "availabilityStatus": 0,
+    "privileges": null
+},
+```
+
+---
+
+## GET /loadsavedselections
+
+Load saved selection information into the ui dropdown.
+
+### Response
+
+* Status: 200
+
+---
+
+## POST /saveselection
+
+Saves predefined list of settings for running the governance collector.
+
+### Response
+
+* Status: 200
+
+---
+
+## POST /deletesaveselection
+
+Deletes the saved selection from the list and file of stored saved selections.
+
+### Response
+
+* Status: 200
