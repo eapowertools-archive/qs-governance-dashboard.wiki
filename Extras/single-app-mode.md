@@ -20,4 +20,4 @@ Sometimes it's helpful to run metadata collection for a single app in a qsgc dep
 
 8. Launch a web browser and navigate to `http://localhost:8591/governance/ui/`.  Select a server from the first drop down list, and the second drop down list will populate with the apps available on that server.
 
-![singleApp](https://eapowertools.s3.amazonaws.com/governance-collector/img/webapp/SingleApp.png)
+![singleApp](https://github.com/eapowertools/qs-governance-dashboard/wiki/img/webapp/SingleApp.png)
