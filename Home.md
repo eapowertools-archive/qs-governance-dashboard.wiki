@@ -31,7 +31,7 @@ The qsgc 2 tier application with a web application and an agent.
 
 Before continuing, please reflect on your expertise with node.js applications.
 
-If you are looking for an easy install experience, we highly recommend the **[installer](https://s3.amazonaws.com/eapowertools/governance-collector/bin/qs-governance-collector.exe)**.
+If you are looking for an easy install experience, we highly recommend the **[installer](https://github.com/eapowertools/qs-governance-dashboard/releases/latest)**.
 
 If you fancy yourself a person who turns your nose up at installers, the Governance Collector requires:
 

@@ -1,6 +1,6 @@
 # Installing qs-governance-collector using the installer
 
-### **[Download the latest installer from here](https://s3.amazonaws.com/eapowertools/governance-collector/bin/qs-governance-collector.exe)**
+### **[Download the latest installer from here](https://github.com/eapowertools/qs-governance-dashboard/releases/latest)**
 
 1. Save the installer to a location of your choosing.
 
